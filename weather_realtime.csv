@@ -560,3 +560,4 @@ Timestamp,City,Latitude,Longitude,Temperature_C,Feels_Like_C,Humidity_Percent,Pr
 2026-12-05 01:58:24,Jatani,20.1667,85.7,18.02,18.18,88,1016,0,20,Mist,mist,1200
 2026-12-05 10:07:49,Jatani,20.1667,85.7,27.11,28.45,63,1012,2.06,20,Haze,haze,2500
 2026-12-05 18:45:00,Jatani,20.1667,85.7,19.89,20.34,92,1013,1.03,1,Mist,mist,1700
+2026-12-06 00:34:24,Jatani,20.1667,85.7,17.02,17.23,94,1014,0,26,Mist,mist,1100
