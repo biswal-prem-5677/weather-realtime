@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/weather-realtime/main/assets/banner.svg" alt="weather-realtime" width="100%"/></p>
+
 <div align="center">
 
 # 🌦️ weather-realtime
